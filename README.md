@@ -1,8 +1,6 @@
 # unsplash_5k_camera
 
-- unsplash_5k_camera_4358_20260329
-
-- https://pan.quark.cn/s/3ca7dabcbc6d
+- camera_4358_20260329
 
 | 品牌 | 主要设备类型 | 代表系列 |
 | :--- | :--- | :--- |
