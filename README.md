@@ -1,5 +1,7 @@
 # unsplash_5k_camera
 
+[![Static Badge](https://img.shields.io/badge/HuggingFace-Dataset-yellow?logo=huggingface)](https://huggingface.co/datasets/feeday/unsplash_5k_camera)
+
 - camera_4358_20260329
 
 | 品牌 | 主要设备类型 | 代表系列 |
